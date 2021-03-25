@@ -7,3 +7,8 @@ The Debian package filename is parsed to extract the package name, version,
 Debian distribution and architecture. The file ~/.bintray.conf is read for
 authority and repository information and then the file is uploaded to the
 Bintray repository using curl.
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com
